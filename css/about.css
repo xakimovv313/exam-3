@@ -1,0 +1,67 @@
+.container-about {
+    width: 720px;
+    margin: 0 auto;
+    padding: 170px 20px 0 20px;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 130px;
+}
+
+.container-about h1 {
+    font-family: quicksand;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 130%;
+    letter-spacing: 3%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #242424;
+}
+
+.container-about p {
+    margin-top: 30px;
+    max-width: 720px;
+    text-align: left;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 4%;
+    color: #242424;
+}
+
+.container-about img {
+    margin-top: 10px;
+}
+
+.about-img {
+    padding-bottom: 120px;}
+
+.about-scissor {
+    position: relative;
+    right: 5px;
+    margin-top: -45px;
+}
+
+@media (max-width: 1300px) {
+
+    .container-about h1 {
+        font-size: 48px;
+    }
+
+    .container-about p {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .container-about {
+        width: 90%;
+    }
+
+    #a {
+        width: 100%;
+        height: auto;
+    }
+
+
+}

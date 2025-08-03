@@ -1,0 +1,37 @@
+#news {
+    font-family: quicksand;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 130%;
+    letter-spacing: 3%;
+    text-align: right;
+    text-transform: capitalize;
+    color: #242424;
+}
+
+.news-cards-h {
+    margin-top: 77px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+}
+
+.news-a {
+    display: inline-block;
+    margin-top: 50px;
+    font-family: Open Sans;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    text-transform: capitalize;
+    color: #242424;
+    text-decoration: none;
+}
+
+.news-a:hover {
+    cursor: pointer;
+    color: red;
+    text-decoration: underline;
+}
